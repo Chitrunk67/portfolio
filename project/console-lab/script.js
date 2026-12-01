@@ -1,5 +1,5 @@
 // ภารกิจ 1: ตัวแปรและชนิดข้อมูล
-const nickname = "ต้นกล้า";
+const nickname = "บีน";
 const level = 5;
 const likeCoding = true;
 console.log(
@@ -15,8 +15,8 @@ console.log(
 function calcTotal(price, qty) {
   return price * qty;
 }
-const juiceTotal = calcTotal(35, 4);
-console.log("ภารกิจ 2: น้ำส้ม 4 ขวด", juiceTotal, "บาท");
+const shirtTotal = calcTotal(2500, 8);
+console.log("ภารกิจ 2: เสื้อ TSS 8 ตัว", shirtTotal, "บาท");
 
 // ภารกิจ 3: ฟังก์ชันตัดเกรดด้วย if / else
 function calcGrade(score) {
@@ -35,11 +35,11 @@ console.log(
 
 // ภารกิจ 4: Array ของสิ่งที่ชอบ
 const favorites = [
-  "เขียนโค้ด",
-  "ฟุตบอล",
-  "นอน"
+  "เล่นบาส",
+  "ดูอนิเมะ",
+  "ฟังเพลง"
 ];
-favorites.push("กิน");
+favorites.push("เล่นเกม");
 for (const item of favorites) {
   console.log("ภารกิจ 4: ชอบ", item);
 }
@@ -50,7 +50,7 @@ console.log("ภารกิจ 4: ทั้งหมด", favCount, "อย่�
 const me = {
   name: nickname,
   level: level,
-  skills: ["HTML", "CSS", "JavaScript"]
+  skills: ["Python", "HTML", "CSS", "JavaScript"]
 };
 const skillCount = me.skills.length;
 console.log(
@@ -58,9 +58,9 @@ console.log(
 );
 
 const friends = [
-  { name: "ต้นไผ่", score: 9 },
-  { name: "กู๊ด", score: 6 },
-  { name: "นนท์", score: 3 }
+  { name: "เจมส์", score: 10 },
+  { name: "ปอนด์", score: 7 },
+  { name: "พีท", score: 2 }
 ];
 
 for (const friend of friends) {
